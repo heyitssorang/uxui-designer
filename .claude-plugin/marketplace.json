@@ -1,0 +1,8 @@
+﻿{
+  "name": "uxui-design",
+  "description": "UX/UI design agent built on Astryx and StyleX",
+  "owner": { "name": "heyitssorang" },
+  "plugins": [
+    { "name": "uxui-designer", "source": "./plugins/uxui-designer", "description": "UX/UI design agent built on Astryx + StyleX, with a micro-interaction library" }
+  ]
+}

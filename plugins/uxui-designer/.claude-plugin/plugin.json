@@ -1,0 +1,6 @@
+﻿{
+  "name": "uxui-designer",
+  "version": "0.2.0",
+  "description": "uxui-designer agent: designs web/app UX and UI with Astryx (@astryxdesign/*) and StyleX, plus 13 micro-interaction recipes.",
+  "author": { "name": "heyitssorang" }
+}
